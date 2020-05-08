@@ -14,4 +14,10 @@ p-value
 Critical Values
 - if you want p value of 5%, p value needs to be below the critical value shown 
 
-df only tests for trend stationarity 
+adf only tests for trend stationarity
+
+Other transformations used for achieving stationarity:
+- log 
+- square root
+- proportional change
+-- (df.shift(1)/df)
