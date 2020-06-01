@@ -1,3 +1,6 @@
+[Mathmatical Structure of ARIMA](http://people.duke.edu/~rnau/Mathematical_structure_of_ARIMA_models--Robert_Nau.pdf)
+
+
 TIME SERIES MODEL
 Y_t = \mu + Y_{t-1} 
 + \phi (Y_{t-1} - Y_{t-2}) 
